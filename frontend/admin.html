@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin | Sri Sankara Trading</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header class="admin-header">
+    <div>
+      <p class="eyebrow">Admin Panel</p>
+      <h1>Manage products and orders</h1>
+    </div>
+    <a href="index.html" class="back-link">Back to Store</a>
+  </header>
+
+  <main class="admin-grid">
+    <section class="admin-card">
+      <h2>Add / Edit Product</h2>
+      <form id="productForm">
+        <input type="hidden" id="productId">
+        <label>
+          Product name
+          <input type="text" id="productName" required>
+        </label>
+        <label>
+          Category
+          <select id="productCategory" required>
+            <option value="Food">Food</option>
+            <option value="Medical">Medical</option>
+            <option value="Pooja">Pooja</option>
+            <option value="Pickles">Pickles</option>
+            <option value="Appalam">Appalam</option>
+            <option value="Snacks">Snacks</option>
+            <option value="Agarbathi">Agarbathi</option>
+          </select>
+        </label>
+        <label>
+          Price
+          <input type="number" id="productPrice" min="1" required>
+        </label>
+        <label>
+          Image URL
+          <input type="url" id="productImage" placeholder="https://..." required>
+        </label>
+        <label>
+          Stock
+          <input type="number" id="productStock" min="0" value="100" required>
+        </label>
+        <div class="form-actions">
+          <button type="submit" class="save-button">Save Product</button>
+          <button type="button" class="reset-button" id="resetForm">Clear</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="admin-card admin-table-card">
+      <h2>Product Catalog</h2>
+      <div class="table-wrapper">
+        <table id="productTable">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Category</th>
+              <th>Price</th>
+              <th>Stock</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="admin-card admin-table-card full-width">
+      <h2>Recent Orders</h2>
+      <div class="table-wrapper">
+        <table id="orderTable">
+          <thead>
+            <tr>
+              <th>Customer</th>
+              <th>Total</th>
+              <th>Payment</th>
+              <th>Status</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

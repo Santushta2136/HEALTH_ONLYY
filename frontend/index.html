@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="w/images/god-image.pngidth=device-width, initial-scale=1.0">
+  <title>Sri Sankara Trading</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <button class="dark-mode-toggle" id="darkModeToggle">🌙</button>
+  <header class="hero-card">
+    <div>
+      <p class="eyebrow">Sri Sankara Trading</p>
+      <h1>Order groceries and health products online</h1>
+      <p class="hero-copy">Fast local ordering with a clean app-like experience. Browse categories, add products to cart, and place orders in seconds.</p>
+    </div>
+    <div class="hero-media">
+      <img src="frontend\god-image.png" alt="God Image" class="hero-god-image">
+    </div>
+    <div class="hero-actions">
+      <a class="hero-button" href="#products">Shop Now</a>
+      <a class="hero-button secondary" href="#cart">View Cart</a>
+    </div>
+  </header>
+
+  <section class="category-strip" aria-label="Product categories">
+    <button class="category-item active" data-category="All">All</button>
+    <button class="category-item" data-category="Food">Food</button>
+    <button class="category-item" data-category="Medical">Medical</button>
+    <button class="category-item" data-category="Pooja">Pooja</button>
+    <button class="category-item" data-category="Pickles">Pickles</button>
+    <button class="category-item" data-category="Appalam">Appalam</button>
+    <button class="category-item" data-category="Snacks">Snacks</button>
+    <button class="category-item" data-category="Agarbathi">Agarbathi</button>
+  </section>
+
+  <main class="page-grid">
+    <section class="product-panel" id="products">
+      <div class="section-heading">
+        <h2>Products</h2>
+        <p>Choose from a wide range of grocery and health products with clear pricing and quantity controls.</p>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <aside class="cart-panel" id="cart">
+      <div class="section-heading compact">
+        <h2>Cart</h2>
+        <p>Track your items, update quantities, and complete the order.</p>
+      </div>
+
+      <div class="cart-summary" id="cartSummary">
+        <p class="small-label">Items in cart</p>
+        <ul class="cart-list" id="cartList"></ul>
+        <div class="total-row">
+          <span>Total</span>
+          <strong id="cartTotal">₹0</strong>
+        </div>
+      </div>
+
+      <form class="order-form" id="orderForm">
+        <h3>Order Details</h3>
+        <label>
+          Customer name
+          <input type="text" id="customerName" placeholder="Enter your name" required>
+        </label>
+        <label>
+          Phone number
+          <input type="tel" id="customerPhone" placeholder="Enter your phone" required>
+        </label>
+        <label>
+          Address
+          <textarea id="customerAddress" rows="3" placeholder="Delivery address" required></textarea>
+        </label>
+        <label>
+          Payment method
+          <select id="paymentMethod" required>
+            <option value="UPI">UPI</option>
+            <option value="Cash on Delivery">Cash on Delivery</option>
+            <option value="Card">Card</option>
+          </select>
+        </label>
+        <button type="submit" class="order-button">Place Order</button>
+      </form>
+
+      <div class="invoice-card hidden" id="invoiceCard">
+        <h3>Invoice</h3>
+        <div id="invoiceContent"></div>
+      </div>
+    </aside>
+  </main>
+
+  <a class="whatsapp-float" href="https://wa.me/919999999999?text=Hello%20Sri%20Sankara%20Trading,%20I%20want%20to%20place%20an%20order." target="_blank" rel="noreferrer noopener">
+    <span>WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
